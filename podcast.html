@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous">
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div id="sectionHome">
+        <div class="bg-container-page-1">
+            <h1 class="H1-page-1">Podcasts</h1>
+        </div>
+        <div class="d-flex flex-row justify-content-around">
+            <div class="text-align">
+                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/puri-jagannadh-img.png" onclick="display('sectionPuri')" class="puri-image-page-1">
+                <h1 class="puri-H1-page-1">Puri jagannadh</h1>
+                <p class="puri-para-page-1">24 Episodes</p>
+            </div>
+            <div class="text-align-2">
+                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/tedx-img.png" onclick="display('sectionTedx')" class="Tedx-image-page-1">
+                <h1 class="Tedx-H1-page-1">Tedx talks</h1>
+                <p class="Tedx-para-page-1">12 Episodes</p>
+            </div>
+        </div>
+
+        <div class="d-flex flex-row justify-content-around">
+            <div class="text-align">
+                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/sadhguru-img.png" onclick="display('sectionSadguru')" class="puri-image-page-1">
+                <h1 class="puri-H1-page-1">Sadhguru</h1>
+                <p class="puri-para-page-1">49 Episodes</p>
+            </div>
+            <div class="text-align-2">
+                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/on-purpose-img.png" onclick="display('sectionPurpose')" class="Tedx-image-page-1">
+                <h1 class="Tedx-H1-page-1">On purpose</h1>
+                <p class="Tedx-para-page-1">49 Episodes</p>
+            </div>
+        </div>
+    </div>
+    <div id="sectionPuri">
+        <div>
+            <div class="bg-container-page-2 d-flex flex-row">
+                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/puri-jagannadh-img.png" class="puri-image-page-2">
+                <div>
+                    <p class="p1-page-2">Podcast</p>
+                    <h1 class="h1-puri-page-2">Puri Jagannadh Podcast</h1>
+                    <p class="p2-page-2">The puri podcast</p>
+                </div>
+            </div>
+
+            <div class="bg-container-2-page-2 d-flex flex-row">
+                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/puri-jagannadh-img.png" class="puri-image-page-2">
+                <div>
+                    <h1 class="h2-page-2">Molecular Gastronomy</h1>
+                    <p class="p1-puri-page-2">Anything happens there it will not cook,...</p>
+                    <p class="p2-page-2-C-2">15min</p>
+                </div>
+            </div>
+            <div class="bg-container-2-page-2 d-flex flex-row">
+                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/puri-jagannadh-img.png" class="puri-image-page-2">
+                <div>
+                    <h1 class="h2-page-2">Mysterious book</h1>
+                    <p class="p1-puri-page-2">The voynich manuscript is the 15th century book...</p>
+                    <p class="p2-page-2-C-2">12min</p>
+                </div>
+            </div>
+
+            <div class="bg-container-2-page-2 d-flex flex-row">
+                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/puri-jagannadh-img.png" class="puri-image-page-2">
+                <div>
+                    <h1 class="h2-page-2">Predator Drone</h1>
+                    <p class="p1-puri-page-2">The most powerful drone it is 10 feet height..</p>
+                    <p class="p2-page-2-C-2">10min</p>
+                </div>
+            </div>
+
+            <div class="bg-container-2-page-2 d-flex flex-row">
+                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/puri-jagannadh-img.png" class="puri-image-page-2">
+                <div>
+                    <h1 class="h2-page-2">Paella</h1>
+                    <p class="p1-puri-page-2">The national dish of spain. it was first star...</p>
+                    <p class="p2-page-2-C-2">6min</p>
+                </div>
+            </div>
+            <div class="d-flex flex-row justify-content-end">
+                <button onclick="display('sectionHome')" class="btn btn-primary button-page-2">Back</button>
+            </div>
+        </div>
+    </div>
+    <div id="sectionTedx">
+        <div>
+            <div class="bg-container-page-3 d-flex flex-row">
+                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/tedx-img.png" class="tedx-image-page-3">
+                <div>
+                    <p class="p1-page-3">Podcast</p>
+                    <h1 class="h1-tedx-page-3">The Tedx podcast</h1>
+                    <p class="p2-page-3">The Tedx podcast</p>
+                </div>
+            </div>
+
+            <div class="bg-container-2-page-3 d-flex flex-row">
+                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/tedx-img.png" class="tedx-image-page-3">
+                <div>
+                    <h1 class="h2-page-3">Molecular Gastronomy</h1>
+                    <p class="p1-tedx-page-3">Anything happens there it will not cook,...</p>
+                    <p class="p2-page-3-C-2">15min</p>
+                </div>
+            </div>
+            <div class="bg-container-2-page-3 d-flex flex-row">
+                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/tedx-img.png" class="tedx-image-page-3">
+                <div>
+                    <h1 class="h2-page-3">Mysterious book</h1>
+                    <p class="p1-tedx-page-3">The voynich manuscript is the 15th century book...</p>
+                    <p class="p2-page-3-C-2">12min</p>
+                </div>
+            </div>
+
+            <div class="bg-container-2-page-3 d-flex flex-row">
+                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/tedx-img.png" class="tedx-image-page-3">
+                <div>
+                    <h1 class="h2-page-3">Predator Drone</h1>
+                    <p class="p1-tedx-page-3">The most powerful drone it is 10 feet height..</p>
+                    <p class="p2-page-3-C-2">10min</p>
+                </div>
+            </div>
+
+            <div class="bg-container-2-page-3 d-flex flex-row">
+                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/tedx-img.png" class="tedx-image-page-3">
+                <div>
+                    <h1 class="h2-page-3">Paella</h1>
+                    <p class="p1-tedx-page-3">The national dish of spain. it was first star...</p>
+                    <p class="p2-page-3-C-2">6min</p>
+                </div>
+            </div>
+            <div class="d-flex flex-row justify-content-end">
+                <button onclick="display('sectionHome')" class="btn btn-primary button-page-2">Back</button>
+            </div>
+        </div>
+
+    </div>
+    <div id="sectionSadguru">
+        <div>
+            <div class="bg-container-page-4 d-flex flex-row">
+                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/sadhguru-img.png" class="sadguru-image-page-4">
+                <div>
+                    <p class="p1-page-4">Podcast</p>
+                    <h1 class="h1-sadguru-page-4">The Tedx podcast</h1>
+                    <p class="p2-page-4">The Tedx podcast</p>
+                </div>
+            </div>
+
+            <div class="bg-container-2-page-4 d-flex flex-row">
+                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/sadhguru-img.png" class="sadguru-image-page-4">
+                <div>
+                    <h1 class="h2-page-4">Molecular Gastronomy</h1>
+                    <p class="p1-sadguru-page-4">Anything happens there it will not cook,...</p>
+                    <p class="p2-page-4-C-2">15min</p>
+                </div>
+            </div>
+            <div class="bg-container-2-page-4 d-flex flex-row">
+                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/sadhguru-img.png" class="sadguru-image-page-4">
+                <div>
+                    <h1 class="h2-page-4">Mysterious book</h1>
+                    <p class="p1-sadguru-page-4">The voynich manuscript is the 15th century book...</p>
+                    <p class="p2-page-4-C-2">12min</p>
+                </div>
+            </div>
+
+            <div class="bg-container-2-page-4 d-flex flex-row">
+                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/sadhguru-img.png" class="sadguru-image-page-4">
+                <div>
+                    <h1 class="h2-page-4">Predator Drone</h1>
+                    <p class="p1-sadguru-page-4">The most powerful drone it is 10 feet height..</p>
+                    <p class="p2-page-4-C-2">10min</p>
+                </div>
+            </div>
+
+            <div class="bg-container-2-page-4 d-flex flex-row">
+                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/sadhguru-img.png" class="sadguru-image-page-4">
+                <div>
+                    <h1 class="h2-page-4">Paella</h1>
+                    <p class="p1-sadguru-page-4">The national dish of spain. it was first star...</p>
+                    <p class="p2-page-4-C-2">6min</p>
+                </div>
+            </div>
+            <div class="d-flex flex-row justify-content-end">
+                <button onclick="display('sectionHome')" class="btn btn-primary button-page-2">Back</button>
+            </div>
+        </div>
+    </div>
+    <div id="sectionPurpose">
+        <div>
+            <div class="bg-container-page-5 d-flex flex-row">
+                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/on-purpose-img.png" class="purpose-image-page-5">
+                <div>
+                    <p class="p1-page-5">Podcast</p>
+                    <h1 class="h1-purpose-page-5">The Tedx podcast</h1>
+                    <p class="p2-page-5">The Tedx podcast</p>
+                </div>
+            </div>
+
+            <div class="bg-container-2-page-5 d-flex flex-row">
+                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/on-purpose-img.png" class="purpose-image-page-5">
+                <div>
+                    <h1 class="h2-page-5">Molecular Gastronomy</h1>
+                    <p class="p1-purpose-page-5">Anything happens there it will not cook,...</p>
+                    <p class="p2-page-5-C-2">15min</p>
+                </div>
+            </div>
+            <div class="bg-container-2-page-5 d-flex flex-row">
+                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/on-purpose-img.png" class="purpose-image-page-5">
+                <div>
+                    <h1 class="h2-page-5">Mysterious book</h1>
+                    <p class="p1-purpose-page-5">The voynich manuscript is the 15th century book...</p>
+                    <p class="p2-page-5-C-2">12min</p>
+                </div>
+            </div>
+
+            <div class="bg-container-2-page-5 d-flex flex-row">
+                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/on-purpose-img.png" class="purpose-image-page-5">
+                <div>
+                    <h1 class="h2-page-5">Predator Drone</h1>
+                    <p class="p1-purpose-page-5">The most powerful drone it is 10 feet height..</p>
+                    <p class="p2-page-5-C-2">10min</p>
+                </div>
+            </div>
+
+            <div class="bg-container-2-page-5 d-flex flex-row">
+                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/on-purpose-img.png" class="purpose-image-page-5">
+                <div>
+                    <h1 class="h2-page-5">Paella</h1>
+                    <p class="p1-purpose-page-5">The national dish of spain. it was first star...</p>
+                    <p class="p2-page-5-C-2">6min</p>
+                </div>
+            </div>
+            <div class="d-flex flex-row justify-content-end">
+                <button onclick="display('sectionHome')" class="btn btn-primary button-page-2">Back</button>
+            </div>
+        </div>
+    </div>
+    <script type="text/javascript" src="https://new-assets.ccbp.in/frontend/content/static-ccbp-ui-kit/static-ccbp-ui-kit.js"></script>
+</body>
+
+</html>
